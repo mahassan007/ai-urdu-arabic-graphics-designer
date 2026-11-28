@@ -1,0 +1,9 @@
+{
+  "name": "Default Urdu Studio",
+  "background": "#092c2a",
+  "foreground": "#fff8e8",
+  "accent": "#d9b66f",
+  "muted": "#d6e3d9",
+  "font_urdu": "Noto Nastaliq Urdu",
+  "font_arabic": "Amiri"
+}

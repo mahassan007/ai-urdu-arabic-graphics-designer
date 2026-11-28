@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+fonts/**/*.ttf
+fonts/**/*.otf
+fonts/**/*.woff*
+outputs/*
+!outputs/.gitkeep

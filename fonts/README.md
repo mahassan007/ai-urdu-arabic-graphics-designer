@@ -1,0 +1,1 @@
+Run `python scripts/setup_fonts.py --download` to download freely available Google Fonts into this directory. Respect font licenses; proprietary fonts must be installed separately and must not be committed. The renderer embeds downloaded CSS references to the local font files.
