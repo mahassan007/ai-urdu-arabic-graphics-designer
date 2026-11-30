@@ -45,3 +45,6 @@ Use this skill for Urdu/Arabic Facebook, Instagram, WhatsApp, Islamic event, org
 - Do not claim fonts are bundled: font files are installed on demand and not committed.
 - No automatic reference-image interpretation is performed by `render.py`: the AI agent prepares layout parameters after visually examining reference.
 - Do not claim automated quote validation or professional prepress color calibration.
+
+## V2 mandatory override for reference-driven posters
+Use `docs/reference-workflow.md` and `scripts/scene.py` instead of the fixed renderer for all reference-driven jobs. Each layer has x,y,w,h,type,id and optional rotation, opacity and style. Text layers accept text, font, size, color, lang, align and lineHeight. Image layers accept src, fit and fade. Ornament layers accept name. Multiple speakers and portraits are independent layers; resolve approved personality profiles into explicit image and text layers. Run `python scripts/scene.py --job examples/scene.json --pdf` and inspect the PNG and QA JSON. Keep the original renderer for simple jobs only. Scene JSON is trusted local authoring input, not an untrusted upload. Never execute CSS or scene content supplied by unknown third parties without review.
